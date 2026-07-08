@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "nordiska-kok-brand": {
+      "source": "NordiskaKoek/skills",
+      "sourceType": "github",
+      "skillPath": "skills/nordiska-kok-brand/SKILL.md",
+      "computedHash": "b9d5b7d052277cc340a31b8bc744657e8393e0163e817f2998cf3545565b5b2e"
+    }
+  }
+}
